@@ -19,4 +19,10 @@ The purpose of this application is to teach children about AI and AI-generated c
 
 (c) The answer screen that appears when a question is answered.
 
-
+## Contributions
+- README file
+- Original concept based off Simon Says from Poppy's Playtime
+- Final PowerPoint
+- Demonstration
+- Feedback Report
+- 3D podium model
