@@ -26,3 +26,10 @@ The purpose of this application is to teach children about AI and AI-generated c
 - Demonstration
 - Feedback Report
 - 3D podium model
+- Merged UI
+- Improved UI appearance with a new font and better sizing
+- Added material to podium
+- Improved stage layout for more cohesion with scene
+- Added button animations
+- Randomized crowd jumping on correct answers
+- Added crowd audio for incorrect answers
