@@ -12676,8 +12676,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 0.8705883, b: 0.6784314, a: 1}
-  m_Intensity: 20
+  m_Color: {r: 1, g: 0.50980395, b: 0.15686275, a: 1}
+  m_Intensity: 50
   m_Range: 10
   m_SpotAngle: 110.42545
   m_InnerSpotAngle: 21.80208
