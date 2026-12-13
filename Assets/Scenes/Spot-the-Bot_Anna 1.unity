@@ -304,16 +304,16 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 26909923}
   m_LocalRotation: {x: -0.21263108, y: 0.67437977, z: -0.67437977, w: -0.21263108}
-  m_LocalPosition: {x: 0, y: 0, z: 0.512}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.022}
+  m_LocalScale: {x: 1.1237, y: 1.1237, z: 1.1237}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 871263523}
   m_LocalEulerAnglesHint: {x: 90, y: 180, z: -35}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.094, y: 1.07}
-  m_SizeDelta: {x: 1.491, y: 0.881}
+  m_AnchoredPosition: {x: 0.018, y: 1.07}
+  m_SizeDelta: {x: 0.8, y: 0.45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &26909925
 MonoBehaviour:
@@ -337,8 +337,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: REPLAY
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -362,15 +362,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 2
+  m_fontSize: 1.9
   m_fontSizeBase: 2
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.5
+  m_fontSizeMax: 2
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -379,7 +379,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -435,7 +435,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -498,8 +498,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -54, y: -345.4}
-  m_SizeDelta: {x: 1462.1, y: 10.3}
+  m_AnchoredPosition: {x: 0, y: -350}
+  m_SizeDelta: {x: 1460, y: 110}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &32302586
 MonoBehaviour:
@@ -523,8 +523,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Is this fact True or False? Is this fact made by AI or by a human?
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 5246269320922089318, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -548,15 +548,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 48
-  m_fontSizeBase: 48
+  m_fontSize: 45.45
+  m_fontSizeBase: 52
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 32
+  m_fontSizeMax: 52
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -658,7 +658,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -763,7 +763,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 632, y: 406}
-  m_SizeDelta: {x: 200, y: 50}
+  m_SizeDelta: {x: 300, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &40404350
 MonoBehaviour:
@@ -787,8 +787,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 5246269320922089318, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -812,13 +812,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 56
+  m_fontSizeBase: 56
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
@@ -1195,7 +1195,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 200
   m_Range: 15
   m_SpotAngle: 30
@@ -1677,7 +1677,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 250
   m_Range: 15
   m_SpotAngle: 30
@@ -1866,7 +1866,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -2236,9 +2236,9 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 175285265}
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: -1.9499998}
-  m_LocalScale: {x: 0.001, y: 0.001, z: 0.001}
+  m_LocalRotation: {x: 0.0066436213, y: 0.78103507, z: -0.0021288788, w: 0.6244482}
+  m_LocalPosition: {x: 0, y: 0, z: -1.7069578}
+  m_LocalScale: {x: 0.00223345, y: 0.00223345, z: 0.00223345}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1817665351}
@@ -2250,10 +2250,10 @@ RectTransform:
   - {fileID: 1082041961}
   - {fileID: 1180970518}
   m_Father: {fileID: 1860149411}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0.666, y: 102.717, z: 0.442}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 50.6735, y: 3.31}
+  m_AnchoredPosition: {x: 49.579918, y: 3.666519}
   m_SizeDelta: {x: 1600, y: 900}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &175285267
@@ -2339,6 +2339,9 @@ MonoBehaviour:
   timerText: {fileID: 287440677}
   feedbackPanel: {fileID: 1082041960}
   feedbackText: {fileID: 1657472395}
+  hideQuestionDuringFeedback: 1
+  popDuration: 0.3
+  popStartScale: 0.5
 --- !u!1001 &179714013
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2666,7 +2669,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 200
   m_Range: 15
   m_SpotAngle: 30
@@ -2870,7 +2873,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -3047,7 +3050,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 50af156a431544526b578909ca763534, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.113
+  m_Volume: 0.08
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -3139,13 +3142,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 233645925}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.66212, y: 2.77385, z: 8.60767}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: 0.0031924099, y: 0.1107235, z: -0.0062030954, w: 0.9938268}
+  m_LocalPosition: {x: -10.569155, y: 2.4869223, z: 9.130032}
+  m_LocalScale: {x: 2.23345, y: 2.23345, z: 2.23345}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0.442, y: 12.712, z: -0.666}
 --- !u!1001 &238066758
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3569,6 +3572,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &287440675
 GameObject:
   m_ObjectHideFlags: 0
@@ -3604,7 +3612,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -649, y: 402}
-  m_SizeDelta: {x: 200, y: 50}
+  m_SizeDelta: {x: 300, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &287440677
 MonoBehaviour:
@@ -3628,8 +3636,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 5246269320922089318, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3653,13 +3661,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 56
+  m_fontSizeBase: 56
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
@@ -3763,7 +3771,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -3965,13 +3973,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 351311290}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 58.6735, y: 0, z: -10.592}
+  m_LocalRotation: {x: 0.0031924099, y: 0.1107235, z: -0.0062030954, w: 0.9938268}
+  m_LocalPosition: {x: 56.28706, y: 0.08045149, z: -12.108834}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1860149411}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0.442, y: 12.712, z: -0.666}
 --- !u!114 &351311292
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4075,7 +4083,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 300
   m_Range: 15
   m_SpotAngle: 30
@@ -4460,7 +4468,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 250
   m_Range: 15
   m_SpotAngle: 30
@@ -4766,6 +4774,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &469910802
 GameObject:
   m_ObjectHideFlags: 0
@@ -4907,6 +4920,10 @@ MonoBehaviour:
   moveSpeed: 0.15
   tapDuration: 0.15
   clickSound: {fileID: 0}
+  hoverScale: 1.08
+  pressSquash: 0.2
+  squashDuration: 0.2
+  scaleSpeed: 12
 --- !u!1 &475836641 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d4a0d22bb111e746870ac876c2cef84, type: 3}
@@ -4969,7 +4986,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 250
   m_Range: 15
   m_SpotAngle: 30
@@ -5229,7 +5246,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -6556,6 +6573,10 @@ MonoBehaviour:
   moveSpeed: 0.15
   tapDuration: 0.15
   clickSound: {fileID: 0}
+  hoverScale: 1.08
+  pressSquash: 0.2
+  squashDuration: 0.2
+  scaleSpeed: 12
 --- !u!1001 &647045054
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6636,6 +6657,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &664277980
 GameObject:
   m_ObjectHideFlags: 0
@@ -6881,6 +6907,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &740981111
 GameObject:
   m_ObjectHideFlags: 0
@@ -7022,6 +7053,10 @@ MonoBehaviour:
   moveSpeed: 0.15
   tapDuration: 0.15
   clickSound: {fileID: 0}
+  hoverScale: 1.08
+  pressSquash: 0.2
+  squashDuration: 0.2
+  scaleSpeed: 12
 --- !u!1001 &752950270
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7102,6 +7137,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &760327741
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7259,6 +7299,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &773966693 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a9005bd43fa9f6047b7b4d5269283dee, type: 3}
@@ -8051,6 +8096,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &864710664
 GameObject:
   m_ObjectHideFlags: 0
@@ -8108,7 +8158,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 300
   m_Range: 15
   m_SpotAngle: 30
@@ -8238,16 +8288,16 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 870781238}
   m_LocalRotation: {x: 0, y: 0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0.275}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -0.011}
+  m_LocalScale: {x: 1.2652, y: 1.2652, z: 1.2652}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 740981112}
   m_LocalEulerAnglesHint: {x: 90, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.462, y: 1.12}
-  m_SizeDelta: {x: 1.491, y: 0.881}
+  m_AnchoredPosition: {x: -0.011, y: 1.12}
+  m_SizeDelta: {x: 0.8, y: 0.45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &870781240
 MonoBehaviour:
@@ -8271,8 +8321,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: FALSE
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8299,12 +8349,12 @@ MonoBehaviour:
   m_fontSize: 2
   m_fontSizeBase: 2
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.5
+  m_fontSizeMax: 2
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -8313,7 +8363,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -8369,7 +8419,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8437,6 +8487,10 @@ MonoBehaviour:
   moveSpeed: 0.15
   tapDuration: 0.15
   clickSound: {fileID: 0}
+  hoverScale: 1.08
+  pressSquash: 0.2
+  squashDuration: 0.2
+  scaleSpeed: 12
 --- !u!23 &871263520
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -8568,8 +8622,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -203}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 0, y: -190}
+  m_SizeDelta: {x: 1400, y: 180}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &873750093
 MonoBehaviour:
@@ -8593,8 +8647,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 5246269320922089318, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8618,15 +8672,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 48
-  m_fontSizeBase: 48
+  m_fontSize: 64
+  m_fontSizeBase: 64
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 40
+  m_fontSizeMax: 64
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -8724,6 +8778,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &921992283
 GameObject:
   m_ObjectHideFlags: 0
@@ -8845,7 +8904,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -8995,6 +9054,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &948960714 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a9005bd43fa9f6047b7b4d5269283dee, type: 3}
@@ -9091,13 +9155,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 956241872}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
-  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalRotation: {x: 0.41914853, y: -0.1390728, z: 0.057327926, w: 0.8953696}
+  m_LocalPosition: {x: -2.3473318, y: 3.0801592, z: -1.5019197}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_LocalEulerAnglesHint: {x: 50.043, y: -18.238, z: -1.242}
 --- !u!114 &956241875
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9500,7 +9564,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -9770,16 +9834,16 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1080208840}
   m_LocalRotation: {x: 0, y: 0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0.37}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.006}
+  m_LocalScale: {x: 2.4142, y: 2.4142, z: 2.4142}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1696387005}
   m_LocalEulerAnglesHint: {x: 90, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.654, y: 1.24}
-  m_SizeDelta: {x: 1.491, y: 0.881}
+  m_AnchoredPosition: {x: -0.015, y: 1.24}
+  m_SizeDelta: {x: 0.8, y: 0.45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1080208842
 MonoBehaviour:
@@ -9803,8 +9867,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: AI
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9831,12 +9895,12 @@ MonoBehaviour:
   m_fontSize: 2
   m_fontSizeBase: 2
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.5
+  m_fontSizeMax: 2
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -9845,7 +9909,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -9901,7 +9965,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -9950,17 +10014,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1082041960}
-  m_LocalRotation: {x: 0, y: -0.30070576, z: 0, w: 0.953717}
-  m_LocalPosition: {x: 0, y: 0, z: 495}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1657472397}
   m_Father: {fileID: 175285266}
-  m_LocalEulerAnglesHint: {x: 0, y: -35, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 1822, y: 5}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1082041962
@@ -10458,7 +10522,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -10554,16 +10618,16 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1144177642}
   m_LocalRotation: {x: 0.21263108, y: 0.67437977, z: -0.67437977, w: 0.21263108}
-  m_LocalPosition: {x: 0, y: 0, z: 0.044}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.037}
+  m_LocalScale: {x: 1.4154, y: 1.4154, z: 1.4154}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 642464476}
   m_LocalEulerAnglesHint: {x: 90, y: 180, z: 35}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.643, y: 1.24}
-  m_SizeDelta: {x: 1.491, y: 0.881}
+  m_AnchoredPosition: {x: -0.02, y: 1.24}
+  m_SizeDelta: {x: 0.8, y: 0.45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1144177644
 MonoBehaviour:
@@ -10587,8 +10651,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: TRUE
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -10615,12 +10679,12 @@ MonoBehaviour:
   m_fontSize: 2
   m_fontSizeBase: 2
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.5
+  m_fontSizeMax: 2
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -10629,7 +10693,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -10685,7 +10749,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10789,6 +10853,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1168963441 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a9005bd43fa9f6047b7b4d5269283dee, type: 3}
@@ -10809,6 +10878,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1171583079 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e00fffc22d7198b4a8c41846bfc1c3bd, type: 3}
@@ -10829,6 +10903,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1180970517
 GameObject:
   m_ObjectHideFlags: 0
@@ -10977,6 +11056,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &1196316000
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11069,6 +11153,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1196705381
 GameObject:
   m_ObjectHideFlags: 0
@@ -11192,15 +11281,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1213524334}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0.0031924099, y: 0.1107235, z: -0.0062030954, w: 0.9938268}
+  m_LocalPosition: {x: -0.1267662, y: 0.1336577, z: 0.59589386}
   m_LocalScale: {x: 0.05, y: 0.05, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 682020337}
   - {fileID: 930405481}
   m_Father: {fileID: 921992284}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0.442, y: 12.712, z: -0.666}
 --- !u!114 &1213524336
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11582,6 +11671,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &1232395477
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11752,7 +11846,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 200
   m_Range: 15
   m_SpotAngle: 30
@@ -11875,6 +11969,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1334582592 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e00fffc22d7198b4a8c41846bfc1c3bd, type: 3}
@@ -11895,6 +11994,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &1337557593
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11987,6 +12091,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1343063537
 GameObject:
   m_ObjectHideFlags: 0
@@ -12044,7 +12153,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 200
   m_Range: 15
   m_SpotAngle: 30
@@ -12420,7 +12529,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -12567,7 +12676,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.8705883, b: 0.6784314, a: 1}
   m_Intensity: 20
   m_Range: 10
   m_SpotAngle: 110.42545
@@ -12811,6 +12920,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1461040589
 GameObject:
   m_ObjectHideFlags: 0
@@ -12908,6 +13022,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1477849466
 GameObject:
   m_ObjectHideFlags: 0
@@ -12965,7 +13084,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -13149,7 +13268,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -13245,16 +13364,16 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1505705673}
   m_LocalRotation: {x: -0.21263108, y: 0.67437977, z: -0.67437977, w: -0.21263108}
-  m_LocalPosition: {x: 0, y: 0, z: 0.512}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.039}
+  m_LocalScale: {x: 1.1269294, y: 1.1269294, z: 1.1269294}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 469910803}
   m_LocalEulerAnglesHint: {x: 90, y: 180, z: -35}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.094, y: 1.07}
-  m_SizeDelta: {x: 1.491, y: 0.881}
+  m_AnchoredPosition: {x: 0.01, y: 1.07}
+  m_SizeDelta: {x: 0.8, y: 0.45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1505705675
 MonoBehaviour:
@@ -13278,8 +13397,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: HUMAN
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -13306,12 +13425,12 @@ MonoBehaviour:
   m_fontSize: 2
   m_fontSizeBase: 2
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.5
+  m_fontSizeMax: 2
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -13320,7 +13439,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -13376,7 +13495,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: 2100000, guid: a1c8b71052974e148324573a98f1b53c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -13452,6 +13571,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1526537583 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 07c0d6a0fb6942c4083f85bacdd578ae, type: 3}
@@ -13472,6 +13596,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1536862236 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d4a0d22bb111e746870ac876c2cef84, type: 3}
@@ -13492,6 +13621,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1550951313 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 07c0d6a0fb6942c4083f85bacdd578ae, type: 3}
@@ -13512,6 +13646,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &1552956861
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13592,6 +13731,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1556579163 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e00fffc22d7198b4a8c41846bfc1c3bd, type: 3}
@@ -13654,7 +13798,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 250
   m_Range: 15
   m_SpotAngle: 30
@@ -13804,6 +13948,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1587770153
 GameObject:
   m_ObjectHideFlags: 0
@@ -13861,7 +14010,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 200
   m_Range: 15
   m_SpotAngle: 30
@@ -13951,6 +14100,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1604137417 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d4a0d22bb111e746870ac876c2cef84, type: 3}
@@ -13971,6 +14125,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &1623228932
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14051,6 +14210,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1642512868
 GameObject:
   m_ObjectHideFlags: 0
@@ -14108,7 +14272,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 250
   m_Range: 15
   m_SpotAngle: 30
@@ -14353,15 +14517,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1642997118}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.12137285, y: -0.70097524, z: 0.08649721, w: 0.6974386}
-  m_LocalPosition: {x: -5.699, y: 3.101, z: 8.6}
+  m_LocalRotation: {x: 0.12807919, y: -0.62045425, z: 0.06596036, w: 0.7708965}
+  m_LocalPosition: {x: -6.0124993, y: 3.181, z: 8.142}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1869388848}
   - {fileID: 1005811034}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 16.892, y: -90.73, z: -2.966}
+  m_LocalEulerAnglesHint: {x: 16.22, y: -78.145, z: -3.417}
 --- !u!1 &1657472394
 GameObject:
   m_ObjectHideFlags: 0
@@ -14402,8 +14566,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
+  m_sharedMaterial: {fileID: 5246269320922089318, guid: 7035949f7abba224391b22f5f26b71d9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -14427,15 +14591,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 72
+  m_fontSizeBase: 72
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -14487,17 +14651,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1657472394}
-  m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.000000029802315}
-  m_LocalPosition: {x: 0, y: 0, z: 22.5}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1082041961}
-  m_LocalEulerAnglesHint: {x: 0, y: 145, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 4.2, y: 31}
-  m_SizeDelta: {x: 1368.1, y: 652.7}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+  m_AnchorMin: {x: 0.1, y: 0.1}
+  m_AnchorMax: {x: 0.9, y: 0.9}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1669887313
 GameObject:
@@ -14647,6 +14811,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1686417529
 GameObject:
   m_ObjectHideFlags: 0
@@ -14704,7 +14873,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -14848,6 +15017,9 @@ MonoBehaviour:
   correctAnswerSound: {fileID: 8300000, guid: 52320e590bf774734a288886eba557ba, type: 3}
   incorrectAnswerSound: {fileID: 8300000, guid: 4b4dd7245f6104c8c8eb07ccf6b386ed, type: 3}
   applauseSound: {fileID: 8300000, guid: 7761f3f09cee2453193c5f47336688a4, type: 3}
+  crowdCheerSound: {fileID: 8300000, guid: fc56bea458cb478497dbcea203dc81f7, type: 3}
+  crowdCheerSeconds: 7
+  crowdWrongSound: {fileID: 8300000, guid: 53d07be282fd461996f97562cc4438d2, type: 3}
   animals:
   - {fileID: 2128364794}
   - {fileID: 1980405314}
@@ -14904,6 +15076,7 @@ MonoBehaviour:
   - {fileID: 2136092812}
   - {fileID: 1332944907}
   - {fileID: 1526537585}
+  crowdCheersOnCorrect: 1
   applauseStartTime: 2
   applauseLength: 4
   roundSeconds: 60
@@ -15137,6 +15310,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1696387004
 GameObject:
   m_ObjectHideFlags: 0
@@ -15278,6 +15456,10 @@ MonoBehaviour:
   moveSpeed: 0.15
   tapDuration: 0.15
   clickSound: {fileID: 0}
+  hoverScale: 1.08
+  pressSquash: 0.2
+  squashDuration: 0.2
+  scaleSpeed: 12
 --- !u!1 &1724178049 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e00fffc22d7198b4a8c41846bfc1c3bd, type: 3}
@@ -15298,6 +15480,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1736416596
 GameObject:
   m_ObjectHideFlags: 0
@@ -15445,6 +15632,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1817665350
 GameObject:
   m_ObjectHideFlags: 0
@@ -15577,7 +15769,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 300
   m_Range: 15
   m_SpotAngle: 30
@@ -15704,7 +15896,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 10
   m_Range: 15
   m_SpotAngle: 30
@@ -15899,6 +16091,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1867042848
 GameObject:
   m_ObjectHideFlags: 0
@@ -16368,6 +16565,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &1909403829
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16390,44 +16592,48 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.808
+      value: -7.121687
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.028
+      value: 1.1211061
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8.598
+      value: 8.373853
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071068
+      value: 0.6244482
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: 0.0066436213
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.7071068
+      value: 0.78103507
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0.0021288788
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: 0.666
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
+      value: 102.717
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 0.442
       objectReference: {fileID: 0}
+    - target: {fileID: -6067185528594298527, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: abb4f0b31698c904b99fe79e979184f4, type: 2}
     - target: {fileID: 919132149155446097, guid: 254886bdc8cef1a4cacc7b696bb157b6, type: 3}
       propertyPath: m_Name
       value: playerPodium
@@ -16465,6 +16671,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1911045971 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 07c0d6a0fb6942c4083f85bacdd578ae, type: 3}
@@ -16485,6 +16696,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1912936085 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e00fffc22d7198b4a8c41846bfc1c3bd, type: 3}
@@ -16505,6 +16721,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1922137808
 GameObject:
   m_ObjectHideFlags: 0
@@ -16672,6 +16893,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1926064225
 GameObject:
   m_ObjectHideFlags: 0
@@ -16778,13 +17004,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1926064225}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.8511069, z: -0, w: 0.5249925}
-  m_LocalPosition: {x: -8.25, y: 2.15, z: 7.787}
+  m_LocalRotation: {x: -0.0068317414, y: -0.98714614, z: -0.0014132353, w: -0.15966779}
+  m_LocalPosition: {x: -7.0932803, y: 2.2337236, z: 10.208207}
   m_LocalScale: {x: 1.9806778, y: 1.9806778, z: 1.9806778}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: -116.665, z: 0}
+  m_LocalEulerAnglesHint: {x: -0.035, y: -198.376, z: 0.799}
 --- !u!1001 &1927885132
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16877,6 +17103,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1937505226 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e00fffc22d7198b4a8c41846bfc1c3bd, type: 3}
@@ -16897,6 +17128,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1944292817 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 07c0d6a0fb6942c4083f85bacdd578ae, type: 3}
@@ -16922,6 +17158,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1955533914 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 07c0d6a0fb6942c4083f85bacdd578ae, type: 3}
@@ -16942,6 +17183,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &1970162066
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17363,6 +17609,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &1980405311
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17443,6 +17694,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1980944777 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a9005bd43fa9f6047b7b4d5269283dee, type: 3}
@@ -17463,6 +17719,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &1983398301
 GameObject:
   m_ObjectHideFlags: 0
@@ -17520,7 +17781,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7294118, g: 0.3333333, b: 0.8274511, a: 1}
   m_Intensity: 300
   m_Range: 15
   m_SpotAngle: 30
@@ -17702,6 +17963,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &2038287280 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d4a0d22bb111e746870ac876c2cef84, type: 3}
@@ -17722,6 +17988,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &2042331005
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17814,6 +18085,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &2076274436
 GameObject:
   m_ObjectHideFlags: 0
@@ -17983,6 +18259,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &2097608430 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e00fffc22d7198b4a8c41846bfc1c3bd, type: 3}
@@ -18003,6 +18284,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &2119353801
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18095,6 +18381,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &2128364792 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d4a0d22bb111e746870ac876c2cef84, type: 3}
@@ -18115,6 +18406,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1 &2136092810 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 07c0d6a0fb6942c4083f85bacdd578ae, type: 3}
@@ -18135,6 +18431,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1001 &2137903585
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18233,6 +18534,11 @@ MonoBehaviour:
   jumpHeight: 0.4
   jumpDuration: 0.5
   numberOfJumps: 6
+  maxStartDelay: 0.6
+  heightVariation: 0.3
+  durationVariation: 0.2
+  maxExtraJumps: 2
+  maxPauseBetweenJumps: 0.15
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

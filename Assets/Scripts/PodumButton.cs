@@ -25,9 +25,18 @@ public class PodiumButton : MonoBehaviour
     public float tapDuration = 0.15f;     // how long Lock In stays down
     public AudioClip clickSound;
 
+    [Header("Scale Animation")]
+    public float hoverScale = 1.08f;      // grows a little when a hand hovers over it
+    public float pressSquash = 0.2f;      // how much it squishes on a press (0.2 = 20%)
+    public float squashDuration = 0.2f;   // seconds for the squish-and-bounce
+    public float scaleSpeed = 12f;        // how quickly it eases toward the hover size
+
     bool isSelected, isHovered;
     float tapTimer;
+    float squashTimer;
+    float hoverAmount;                    // 0 = idle size, 1 = hover size
     Vector3 restPos;
+    Vector3 restScale;
 
     void Awake()
     {
@@ -35,6 +44,7 @@ public class PodiumButton : MonoBehaviour
         if (rend == null) rend = GetComponentInChildren<Renderer>();
         if (rend != null) idleColor = rend.material.color;
         restPos = visual.localPosition;
+        restScale = visual.localScale;
         UpdateColor();
     }
 
@@ -46,6 +56,22 @@ public class PodiumButton : MonoBehaviour
         Vector3 target = restPos + (down ? Vector3.down * pressDepth : Vector3.zero);
         visual.localPosition = Vector3.MoveTowards(
             visual.localPosition, target, moveSpeed * Time.deltaTime);
+
+        // Ease toward the hover size
+        hoverAmount = Mathf.MoveTowards(hoverAmount, isHovered ? 1f : 0f, scaleSpeed * Time.deltaTime);
+        float scale = Mathf.Lerp(1f, hoverScale, hoverAmount);
+
+        // Squish flat and wide, then bounce back
+        Vector3 squash = Vector3.one;
+        if (squashTimer > 0f)
+        {
+            squashTimer -= Time.deltaTime;
+            float p = 1f - Mathf.Clamp01(squashTimer / squashDuration);
+            float s = Mathf.Sin(p * Mathf.PI) * pressSquash;
+            squash = new Vector3(1f + s * 0.5f, 1f - s, 1f + s * 0.5f);
+        }
+
+        visual.localScale = Vector3.Scale(restScale * scale, squash);
     }
 
     // ---- Hook these up in the Inspector (see steps below) ----
@@ -63,6 +89,7 @@ public class PodiumButton : MonoBehaviour
         }
 
         tapTimer = tapDuration;
+        squashTimer = squashDuration;
         if (clickSound != null) AudioSource.PlayClipAtPoint(clickSound, transform.position);
 
         quiz.OnButtonPressed(kind);

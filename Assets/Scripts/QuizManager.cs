@@ -16,8 +16,17 @@ public class QuizManager : MonoBehaviour
 
     public AudioClip applauseSound;
 
+    [Header("Crowd Cheer (correct answers)")]
+    public AudioClip crowdCheerSound;
+    public float crowdCheerSeconds = 7f;   // plays only the last this-many seconds of the clip
+    AudioSource cheerSource;
+
+    [Header("Crowd Reaction (wrong answers)")]
+    public AudioClip crowdWrongSound;
+
     [Header("End Game Celebration")]
     public AnimalAnimation[] animals;
+    public bool crowdCheersOnCorrect = true;   // crowd jumps when both answers are right
 
     public float applauseStartTime = 2f;
     public float applauseLength = 4f;
@@ -118,11 +127,14 @@ public class QuizManager : MonoBehaviour
         {
             if (correctAnswerSound != null)
                 AudioSource.PlayClipAtPoint(correctAnswerSound, Camera.main.transform.position);
+            if (crowdCheersOnCorrect) CelebrateCrowd();
+            PlayCrowdCheer();
         }
         else
         {
             if (incorrectAnswerSound != null)
                 AudioSource.PlayClipAtPoint(incorrectAnswerSound, Camera.main.transform.position);
+            PlayCrowdWrong();
         }
 
         int points = 0;
@@ -167,14 +179,47 @@ public class QuizManager : MonoBehaviour
         {
             StartCoroutine(PlayApplause());
         }
+        CelebrateCrowd();
+        if (playAgainButton != null) playAgainButton.SetActive(true);
+    }
+
+
+    void CelebrateCrowd()
+    {
+        if (animals == null) return;
         foreach (AnimalAnimation animal in animals)
         {
             if (animal != null)
                 animal.Celebrate();
         }
-        if (playAgainButton != null) playAgainButton.SetActive(true);
     }
 
+    void PlayCrowdCheer()
+    {
+        if (crowdCheerSound == null) return;
+        // Only the last crowdCheerSeconds of the clip
+        PlayCrowd(crowdCheerSound, Mathf.Max(0f, crowdCheerSound.length - crowdCheerSeconds));
+    }
+
+    void PlayCrowdWrong()
+    {
+        if (crowdWrongSound == null) return;
+        PlayCrowd(crowdWrongSound, 0f);
+    }
+
+    void PlayCrowd(AudioClip clip, float startTime)
+    {
+        if (cheerSource == null)
+        {
+            cheerSource = gameObject.AddComponent<AudioSource>();
+            cheerSource.playOnAwake = false;
+            cheerSource.spatialBlend = 0f;   // same volume wherever the player stands
+        }
+        cheerSource.Stop();                  // cut off the previous reaction if it's still going
+        cheerSource.clip = clip;
+        cheerSource.time = startTime;
+        cheerSource.Play();
+    }
 
     IEnumerator PlayApplause()
     {
