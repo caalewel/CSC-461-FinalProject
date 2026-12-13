@@ -33,3 +33,5 @@ The purpose of this application is to teach children about AI and AI-generated c
 - Added button animations
 - Randomized crowd jumping on correct answers
 - Added crowd audio for incorrect answers
+- Improved environmental light
+- Modified material colors
